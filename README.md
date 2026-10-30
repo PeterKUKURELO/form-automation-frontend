@@ -87,8 +87,8 @@ BACKEND_API_URL=http://localhost:8000
 
 El navegador siempre llama a `/api/upload`. Next.js reenvía esa ruta a
 `BACKEND_API_URL`, por lo que la variable no necesita ser pública. Si no se
-configura, se utiliza el servidor de pruebas
-`http://217.196.61.5:9090/api`.
+configura, se utiliza el servidor seguro
+`https://camila-automation.duckdns.org/api`.
 
 4. **Ejecutar en modo desarrollo**
 ```bash
@@ -205,8 +205,8 @@ npm run start
 ### Variables de Entorno para Producción
 
 No es necesario configurar variables para el despliegue de pruebas en Vercel.
-El servidor `http://217.196.61.5:9090/api` ya está configurado como destino
-predeterminado.
+El servidor `https://camila-automation.duckdns.org/api` ya está configurado
+como destino predeterminado.
 
 Para reemplazarlo en otro ambiente se puede configurar:
 
@@ -214,12 +214,12 @@ Para reemplazarlo en otro ambiente se puede configurar:
 # API directa de FastAPI
 BACKEND_API_URL=https://tu-backend-url.com
 
-# O Nginx del proyecto, cuando publica la API bajo /api
-BACKEND_API_URL=http://217.196.61.5:9090/api
+# O el servidor seguro del proyecto, que publica la API bajo /api
+BACKEND_API_URL=https://camila-automation.duckdns.org/api
 ```
 
-No uses `NEXT_PUBLIC_API_URL`: expondría la URL al navegador y una API HTTP
-sería bloqueada por contenido mixto desde el frontend HTTPS.
+No uses `NEXT_PUBLIC_API_URL`: expondría innecesariamente la URL del backend al
+navegador. El proxy permite que el frontend y la API se comuniquen por HTTPS.
 
 ### Plataformas Recomendadas
 - **Vercel** (recomendado para Next.js)

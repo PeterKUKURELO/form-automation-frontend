@@ -1,5 +1,5 @@
 /** @type {import('next').NextConfig} */
-const defaultBackendApiUrl = 'http://217.196.61.5:9090/api'
+const defaultBackendApiUrl = 'https://camila-automation.duckdns.org/api'
 
 const nextConfig = {
   // La API de FastAPI usa una barra final. Evita que Next/Vercel responda 308
