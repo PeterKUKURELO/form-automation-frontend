@@ -1,0 +1,12 @@
+{
+  "title": "Camila Automation | Registros sin fricción",
+  "description": "Automatización inteligente de registros desde Excel, con monitoreo en tiempo real y reportes claros.",
+  "language": "es",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
